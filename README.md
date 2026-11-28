@@ -4,19 +4,17 @@
 <h3 align="center">Digital Forensics Engineering Student</h3>
 
 <p align="center">
-  Artificial Intelligence • Cybersecurity • Digital Forensics • Data Science
+  Artificial Intelligence • Cybersecurity • Digital Forensics • Software Development • Data Science
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/University-Fırat%20University-2563EB?style=flat-square" />
   <img src="https://img.shields.io/badge/Research-TÜBİTAK%202209--A-DC2626?style=flat-square" />
   <img src="https://img.shields.io/badge/Open%20To-Internships-16A34A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Academic%20Projects-7-7952B3?style=flat-square" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/melike-altas">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
   <a href="https://github.com/melikealts">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -28,7 +26,7 @@
 
 I'm a Digital Forensics Engineering student at Fırat University, Türkiye, with a strong interest in artificial intelligence, cybersecurity, digital forensics, and software development.
 
-My academic projects explore the intersection of intelligent systems, digital security, computer vision, and data science.
+My academic projects explore the intersection of intelligent systems, digital security, computer vision, data science, and database-driven web applications.
 
 I enjoy applying theoretical knowledge to practical problems through research, experimentation, and software development.
 
@@ -39,6 +37,8 @@ I enjoy applying theoretical knowledge to practical problems through research, e
 - 👁️ Developing computer vision and image processing projects
 - 📊 Working with data collection, analysis, and visualization
 - 🛡️ Exploring vulnerability analysis and defensive security
+- 💻 Developing web applications using MVC architecture
+- 🗄️ Working with relational databases and ORM technologies
 - 📚 Continuously learning and improving my technical skills
 - 💼 Open to internship and professional development opportunities
 
@@ -49,9 +49,11 @@ I enjoy applying theoretical knowledge to practical problems through research, e
 ### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
 ### Artificial Intelligence & Deep Learning
 
@@ -67,15 +69,25 @@ I enjoy applying theoretical knowledge to practical problems through research, e
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=for-the-badge)
-![Scrapy](https://img.shields.io/badge/Scrapy-60A839?style=for-the-badge&logo=scrapy&logoColor=white)
+![Scrapy](https://img.shields.io/badge/Scrapy-60A839?style=for-the-badge)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
-### Web Development & Databases
+### Web & Software Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET Framework](https://img.shields.io/badge/.NET%20Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![Razor](https://img.shields.io/badge/Razor-512BD4?style=for-the-badge)
+
+### Databases & ORM
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
+![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge)
 
 ### Cybersecurity & Development Tools
 
@@ -83,6 +95,7 @@ I enjoy applying theoretical knowledge to practical problems through research, e
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
@@ -131,6 +144,30 @@ A deep learning-based medical image classification project combining transfer le
 
 ---
 
+### 📚 ASP.NET MVC Library Management System
+
+A database-driven library management application developed using C#, ASP.NET MVC, Entity Framework, and Microsoft SQL Server.
+
+- Model-View-Controller architecture
+- Book management
+- Category management
+- Author management
+- Staff management
+- CRUD operations across implemented modules
+- Relational database design
+- Entity Framework ORM integration
+- Razor-based dynamic views
+- Bootstrap user interface
+- Database schema setup script
+
+**Technologies:** C#, ASP.NET MVC, .NET Framework 4.7.2, SQL Server, Entity Framework, Razor, Bootstrap, jQuery
+
+**Status:** Academic application with partially implemented modules. The database setup script was reconstructed from the existing Entity Framework model. Full deployment validation is pending.
+
+[![View Project](https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/melikealts/aspnet-mvc-library-management-system)
+
+---
+
 ### 📷 Real-Time Age & Gender Estimation
 
 An educational computer vision application that performs facial detection and appearance-based demographic estimation using pre-trained deep learning models.
@@ -154,7 +191,7 @@ An educational computer vision application that performs facial detection and ap
 
 ---
 
-### 📚 Books to Scrape — Web Scraping & Data Analysis
+### 📊 Books to Scrape — Web Scraping & Data Analysis
 
 An automated data collection and analysis project designed to extract, process, store, and visualize structured book metadata from an educational website.
 
@@ -221,10 +258,11 @@ An educational cybersecurity study exploring endpoint threats, authentication vu
 
 ## 📌 Project Portfolio Overview
 
-| Project | Domain | Technologies |
+| Project | Domain | Main Technologies |
 |:---|:---|:---|
 | [Cyberbullying Detection App](https://github.com/melikealts/Cyberbullying-Detection-App) | AI & Digital Safety | Python, DistilBERT, PyTorch |
-| [COVID-19 X-Ray Classification](https://github.com/melikealts/covid19-xray-classification) | Medical AI & Computer Vision | MATLAB, CNN, Grad-CAM |
+| [COVID-19 X-Ray Classification](https://github.com/melikealts/covid19-xray-classification) | Medical AI | MATLAB, CNN, Grad-CAM |
+| [Library Management System](https://github.com/melikealts/aspnet-mvc-library-management-system) | Software & Web Development | C#, ASP.NET MVC, SQL Server |
 | [Real-Time Age & Gender Estimation](https://github.com/melikealts/real-time-age-gender-estimation) | Computer Vision | OpenCV, Python, Caffe |
 | [Books Web Scraping & Data Analysis](https://github.com/melikealts/books-web-scraping-data-analysis) | Data Science & Automation | Scrapy, SQLite, Pandas |
 | [Web Application Security Lab](https://github.com/melikealts/web-application-security-lab) | Web Security | PHP, MySQL, OWASP |
@@ -258,14 +296,23 @@ An educational cybersecurity study exploring endpoint threats, authentication vu
 - Threat Detection
 - AI for Cybersecurity
 
-### Data Science & Software Development
+### Software & Web Development
+
+- Object-Oriented Programming
+- MVC Architecture
+- Backend Development
+- Database-Driven Applications
+- Relational Database Design
+- Object-Relational Mapping
+- Secure Software Development
+
+### Data Science & Automation
 
 - Web Scraping
 - Data Collection and Processing
 - Statistical Analysis
 - Data Visualization
 - Database Management
-- Software Development
 - Automation
 
 ---
@@ -303,12 +350,9 @@ Research on AI-based cyberbullying detection, natural language processing, onlin
 
 ## 🤝 Connect With Me
 
-I'm open to internship opportunities, academic research collaborations, and professional development in artificial intelligence, cybersecurity, and digital forensics.
+I'm open to internship opportunities, academic research collaborations, and professional development in artificial intelligence, cybersecurity, digital forensics, and software engineering.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/melike-altas">
-    <img src="https://img.shields.io/badge/LinkedIn-Melike%20Altaş-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
   <a href="https://github.com/melikealts">
     <img src="https://img.shields.io/badge/GitHub-melikealts-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
