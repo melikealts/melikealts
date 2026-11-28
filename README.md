@@ -485,9 +485,15 @@ Continuously exploring new research topics, academic collaborations, and practic
 
 </div>
 
-<!-- SNAKE_ANIMATION_START -->
-<!-- Add the holographic contribution snake after workflow setup. -->
-<!-- SNAKE_ANIMATION_END -->
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/melikealts/melikealts/output/holographic-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/melikealts/melikealts/output/holographic-snake.svg"/>
+    <img width="100%" alt="Holographic Contribution Snake" src="https://raw.githubusercontent.com/melikealts/melikealts/output/holographic-snake.svg"/>
+  </picture>
+</div>
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FF1493,50:A855F7,100:22D3EE&height=3"/>
 
