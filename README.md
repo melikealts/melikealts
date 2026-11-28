@@ -481,8 +481,6 @@ Continuously exploring new research topics, academic collaborations, and practic
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=melikealts&bg_color=0D0718&color=F9A8D4&line=EC4899&point=22D3EE&area=true&area_color=A855F7&hide_border=false&border_color=A855F7&radius=12" alt="Contribution Graph"/>
-
 </div>
 
 
